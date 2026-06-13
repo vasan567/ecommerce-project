@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Products</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <h1>Products</h1>
+
+    <select id="sort">
+
+        <option value="">
+            Sort By
+        </option>
+
+        <option value="low">
+            Price Low To High
+        </option>
+
+        <option value="high">
+            Price High To Low
+        </option>
+
+    </select>
+
+
+    <select id="ratingFilter">
+
+<option value="">
+Filter By Rating
+</option>
+
+<option value="4">
+4★ & Above
+</option>
+
+<option value="3">
+3★ & Above
+</option>
+
+</select>
+
+
+    <br><br>
+
+    <br><br>
+
+<label>
+<input type="checkbox"
+class="productFilter"
+value="Laptop">
+
+Laptop
+</label>
+
+<label>
+<input type="checkbox"
+class="productFilter"
+value="Phone">
+
+Phone
+</label>
+
+<label>
+<input type="checkbox"
+class="productFilter"
+value="Headphone">
+
+Headphone
+</label>
+
+<br><br>
+
+    <div id="products"></div>
+
+    <script src="js/products.js"></script>
+
+</body>
+
+</html>
